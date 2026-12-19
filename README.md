@@ -6,7 +6,7 @@ Bilardo salonları için TV skor ekranı ve kasa bilgisayarı paneli. Bir **Nebo
 
 | Dosya | Ne için |
 |---|---|
-| [**Salon paneli**](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Panel-Kurulum.exe) (sürüm 2.1.0) | Kasa bilgisayarına kurulur. Windows 10 veya 11, 64 bit |
+| [**Salon paneli**](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Panel-Kurulum.exe) (sürüm 2.2.1) | Kasa bilgisayarına kurulur. Windows 10 veya 11, 64 bit |
 | [Kullanım kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kullanim-Kilavuzu.pdf) | Salon çalışanları için |
 | [Kurulum kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kurulum-Kilavuzu.pdf) | Donanım gereksinimleri ve kurulum adımları |
 
