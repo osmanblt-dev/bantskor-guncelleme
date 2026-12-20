@@ -6,8 +6,8 @@ Bilardo salonları için TV skor ekranı ve kasa bilgisayarı paneli. Bir **Nebo
 
 | Dosya | Ne için |
 |---|---|
-| [**Salon paneli**](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Panel-Kurulum.exe) (sürüm 2.3.0) | Kasa bilgisayarına kurulur. Windows 10 veya 11, 64 bit |
-| [TV uygulaması](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-TV-2.3.apk) (sürüm 2.3) | Yalnızca panelden kurulamayan TV kutuları için |
+| [**Salon paneli**](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Panel-Kurulum.exe) (sürüm 2.4.0) | Kasa bilgisayarına kurulur. Windows 10 veya 11, 64 bit |
+| [TV uygulaması](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-TV-2.4.apk) (sürüm 2.4) | Yalnızca panelden kurulamayan TV kutuları için |
 | [Kullanım kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kullanim-Kilavuzu.pdf) | Salon çalışanları için |
 | [Kurulum kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kurulum-Kilavuzu.pdf) | Donanım gereksinimleri ve kurulum adımları |
 
@@ -18,8 +18,10 @@ Bilardo salonları için TV skor ekranı ve kasa bilgisayarı paneli. Bir **Nebo
 ## Lisans
 
 1. Her TV 30 gün ücretsiz denenir.
-2. TV'de **AYARLAR > Lisans** ekranındaki cihaz kodunu bize iletin.
-3. Gelen lisans kodunu aynı ekrana yazıp **Etkinleştir**'e basın. Her TV'nin kodu ayrıdır.
+2. Panelde **Lisans > Cihaz kodlarını kopyala** ile bütün masaların kodunu bize gönderin.
+3. Yanıt gelince aynı pencerede **Lisansları yükle**'ye tıklayın. Kod yazmanız gerekmez.
+
+Panel kullanmıyorsanız TV'de **AYARLAR > Lisans** ekranındaki kodu gönderin, sonra **Lisansı internetten al**'a basın.
 
 ## Sık sorulan sorular
 
