@@ -7,12 +7,29 @@ Bilardo salonları için TV skor ekranı ve kasa bilgisayarı paneli. Bir **Nebo
 | Dosya | Ne için |
 |---|---|
 | [**Salon paneli**](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Panel-Kurulum.exe) (sürüm 2.3.0) | Kasa bilgisayarına kurulur. Windows 10 veya 11, 64 bit |
+| [TV uygulaması](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-TV-2.3.apk) (sürüm 2.3) | Yalnızca panelden kurulamayan TV kutuları için |
 | [Kullanım kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kullanim-Kilavuzu.pdf) | Salon çalışanları için |
 | [Kurulum kılavuzu](https://github.com/osmanblt-dev/bantskor-guncelleme/releases/download/guncel/BantSkor-Kurulum-Kilavuzu.pdf) | Donanım gereksinimleri ve kurulum adımları |
 
 - **Windows uyarı verirse:** Kurulum dosyası henüz dijital imzalı değil. Güvenlik ayarlarınızı kapatmayın, bizi arayın.
 - **TV uygulaması:** İndirdiğiniz dosya yalnızca bilgisayara panel kurar. TV kutusuna BantSkor, panelde **Masa ekle > TV'ye kur** ile kurulur; adımlar kurulum kılavuzunda. 30 gün ücretsiz denenir, lisansı NeboraSoft verir.
 - **Güncellemeler:** Kurulu panel yeni sürümü kendisi bulur; yeniden indirmeniz gerekmez.
+
+## Lisans
+
+1. Her TV 30 gün ücretsiz denenir.
+2. TV'de **AYARLAR > Lisans** ekranındaki cihaz kodunu bize iletin.
+3. Gelen lisans kodunu aynı ekrana yazıp **Etkinleştir**'e basın. Her TV'nin kodu ayrıdır.
+
+## Sık sorulan sorular
+
+- **USB bellek gerekir mi?** Hayır. Panel buradan indirilir, TV'lere ağ üzerinden kurar.
+- **Panel TV kutusunu neden görmüyor?** Kutuda BantSkor yoktur. Panelde **Masa ekle > TV'ye kur**'u kullanın. Kutuda **USB hata ayıklama** açık, kutu bilgisayarla aynı ağda olmalı.
+- **İnternet şart mı?** Yalnızca kurulum ve güncellemede. Sonra masa ve kasa internetsiz çalışır.
+- **Samsung veya LG televizyonda çalışır mı?** Doğrudan çalışmaz, Android TV kutusu takılır.
+- **Panelsiz çalışır mı?** TV skor ekranı çalışır; süre, sipariş ve kasa için panel gerekir.
+
+Ayrıntılar kurulum kılavuzunda.
 
 **Destek ve lisans:** 0555 399 84 73 · osmanskry@gmail.com
 
